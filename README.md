@@ -13,7 +13,7 @@ Below are the direct routes per application for configuration in **Google Play C
 | Application | File | Privacy Policy | Terms of Service |
 | :--- | :--- | :--- | :--- |
 | **Quotes** | `quotes.html` | [Direct link](https://github.io) | [Direct link](https://github.io) |
-| *Upcoming App* | `app-name.html` | *Pending* | *Pending* |
+| **Up** | `up.html` | [Direct link](https://github.io) | [Direct link](https://github.io) |
 
 ---
 
@@ -25,8 +25,8 @@ Each application has its own independent HTML file in the root of the repository
 privacy-policies/
 ├── README.md          # Documentation and legal links index
 ├── index.html         # Public portal listing all applications
-├── quotes.html        # Privacy policy and terms for Quotes
-└── [app-name].html    # Future legal documents per application
+├── quotes.html        # Privacy policy and terms for Quotes app
+└── up.html            # Privacy policy and terms for Up game
 ```
 
 ---
