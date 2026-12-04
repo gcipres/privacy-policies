@@ -1,38 +1,39 @@
-# Políticas de Privacidad y Condiciones del Servicio — iPappslab
+# Privacy Policies and Terms of Service — iPappslab
 
-Repositorio centralizado que aloja los documentos legales públicos (**Políticas de Privacidad** y **Condiciones del Servicio**) de todo el catálogo de aplicaciones móviles desarrolladas por **iPappslab**, publicado mediante **GitHub Pages**.
+Centralized repository hosting public legal documents (**Privacy Policies** and **Terms of Service**) for the mobile application catalog developed by **iPappslab**, published via **GitHub Pages**.
 
-🌐 **URL Base del sitio:** `https://github.io`
+🌐 **Site Base URL:** `https://github.io`
 
 ---
 
-## 📱 Catálogo de Aplicaciones
+## 📱 Application Catalog
 
-A continuación se listan las rutas directas por aplicación para su configuración en **Google Play Console** y **Google Cloud Console (OAuth)**:
+Below are the direct routes per application for configuration in **Google Play Console** and **Google Cloud Console (OAuth)**:
 
-| Aplicación | Archivo | Política de Privacidad | Condiciones del Servicio |
+| Application | File | Privacy Policy | Terms of Service |
 | :--- | :--- | :--- | :--- |
-| **Quotes** | `quotes.html` | [Enlace directo](https://github.io) | [Enlace directo](https://github.io) |
-| *Próxima App* | `nombre-app.html` | *Pendiente* | *Pendiente* |
+| **Quotes** | `quotes.html` | [Direct link](https://github.io) | [Direct link](https://github.io) |
+| *Upcoming App* | `app-name.html` | *Pending* | *Pending* |
 
 ---
 
-## 📂 Estructura del Repositorio
+## 📂 Repository Structure
 
-Cada aplicación cuenta con su propio archivo HTML independiente en la raíz del repositorio para cumplir con los requisitos de revisión de Google Play y OAuth:
+Each application has its own independent HTML file in the root of the repository to comply with Google Play and OAuth review requirements:
 
 ```text
 privacy-policies/
-├── README.md          # Documentación e índice de enlaces legales
-├── index.html         # (Opcional) Portal público con el listado de apps
-├── quotes.html        # Política y condiciones de la app Quotes
-└── [nombre-app].html  # Futuros documentos legales por aplicación
+├── README.md          # Documentation and legal links index
+├── index.html         # Public portal listing all applications
+├── quotes.html        # Privacy policy and terms for Quotes
+└── [app-name].html    # Future legal documents per application
 ```
 
+---
 
-## 📬 Contacto y Soporte Legal
+## 📬 Contact and Legal Support
 
-Para consultas sobre privacidad, soporte técnico o solicitudes de eliminación de cuentas y datos de usuario de cualquiera de nuestras aplicaciones:
+For privacy inquiries, technical support, or account and user data deletion requests for any of our applications:
 
-* **Desarrollador:** iPappslab
-* **Correo electrónico:** [ipappslab@gmail.com](mailto:ipappslab@gmail.com)
+* **Developer:** iPappslab
+* **Email:** [ipappslab@gmail.com](mailto:ipappslab@gmail.com)
