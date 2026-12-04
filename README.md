@@ -32,10 +32,21 @@ Each application has its own independent HTML file in the root of the repository
 
 ```text
 privacy-policies/
-├── README.md          # Documentation and legal links index
-├── index.html         # Public portal listing all applications
-├── quotes.html        # Privacy policy and terms for Quotes app
-└── up.html            # Privacy policy and terms for Up game
+├── README.md                   # Documentation and legal links index
+├── index.html                  # Public portal listing all applications
+├── boxing-timer.html           # Privacy policy and terms for Boxing Timer app
+├── dark-chronometer.html       # Privacy policy and terms for Dark Chronometer app
+├── dragon-math-battle.html     # Privacy policy and terms for Dragon Math Battle app
+├── eisenhower-matrix.html      # Privacy policy and terms for Eisenhower Matrix app
+├── focus-day.html              # Privacy policy and terms for Focus Day app
+├── make-it-a-habit.html        # Privacy policy and terms for Make It A Habit app
+├── quiz-primaria.html          # Privacy policy and terms for Quiz Primaria app
+├── quotes.html                 # Privacy policy and terms for Quotes app
+├── roll-the-dice.html          # Privacy policy and terms for Roll The Dice app
+├── safe-money.html             # Privacy policy and terms for Safe Money app
+├── savings.html                # Privacy policy and terms for Savings app
+└── up.html                     # Privacy policy and terms for Up game
+
 ```
 
 ---
