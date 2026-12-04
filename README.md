@@ -12,7 +12,16 @@ Below are the direct routes per application for configuration in **Google Play C
 
 | Application | File | Privacy Policy | Terms of Service |
 | :--- | :--- | :--- | :--- |
+| **Dark Chronometer** | `dark-chronometer.html` | [Direct link](https://gcipres.github.io/privacy-policies/dark-chronometer.html) | [Direct link](https://gcipres.github.io/privacy-policies/dark-chronometer.html) |
+| **Dragon Math Battle** | `dragon-math-battle.html` | [Direct link](https://gcipres.github.io/privacy-policies/dragon-math-battle.html) | [Direct link](https://gcipres.github.io/privacy-policies/dragon-math-battle.html) |
+| **Eisenhower Matrix** | `eisenhower-matrix.html` | [Direct link](https://gcipres.github.io/privacy-policies/eisenhower-matrix.html) | [Direct link](https://gcipres.github.io/privacy-policies/eisenhower-matrix.html) |
+| **Focus Day** | `focus-day.html` | [Direct link](https://gcipres.github.io/privacy-policies/focus-day.html) | [Direct link](https://gcipres.github.io/privacy-policies/focus-day.html) |
+| **Make It A Habit** | `make-it-a-habit.html` | [Direct link](https://gcipres.github.io/privacy-policies/make-it-a-habit.html) | [Direct link](https://gcipres.github.io/privacy-policies/make-it-a-habit.html) |
+| **Quiz Primaria** | `quiz-primaria.html` | [Direct link](https://gcipres.github.io/privacy-policies/quiz-primaria.html) | [Direct link](https://gcipres.github.io/privacy-policies/quiz-primaria.html) |
 | **Quotes** | `quotes.html` | [Direct link](https://gcipres.github.io/privacy-policies/quotes.html) | [Direct link](https://gcipres.github.io/privacy-policies/quotes.html) |
+| **Roll The Dice** | `roll-the-dice.html` | [Direct link](https://gcipres.github.io/privacy-policies/roll-the-dice.html) | [Direct link](https://gcipres.github.io/privacy-policies/roll-the-dice.html) |
+| **Safe Money** | `safe-money.html` | [Direct link](https://gcipres.github.io/privacy-policies/safe-money.html) | [Direct link](https://gcipres.github.io/privacy-policies/safe-money.html) |
+| **Savings** | `savings.html` | [Direct link](https://gcipres.github.io/privacy-policies/savings.html) | [Direct link](https://gcipres.github.io/privacy-policies/savings.html) |
 | **Up** | `up.html` | [Direct link](https://gcipres.github.io/privacy-policies/up.html) | [Direct link](https://gcipres.github.io/privacy-policies/up.html) |
 
 ---
