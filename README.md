@@ -12,6 +12,8 @@ Below are the direct routes per application for configuration in **Google Play C
 
 | Application | File | Privacy Policy | Terms of Service |
 | :--- | :--- | :--- | :--- |
+| **Activity Log** | `activity-log.html` | [Direct link](https://gcipres.github.io/privacy-policies/activity-log.html) | [Direct link](https://gcipres.github.io/privacy-policies/dark-chronometer.html) |
+| **Boxing Timer** | `boxing-timer.html` | [Direct link](https://gcipres.github.io/privacy-policies/boxing-timer.html) | [Direct link](https://gcipres.github.io/privacy-policies/dark-chronometer.html) |
 | **Dark Chronometer** | `dark-chronometer.html` | [Direct link](https://gcipres.github.io/privacy-policies/dark-chronometer.html) | [Direct link](https://gcipres.github.io/privacy-policies/dark-chronometer.html) |
 | **Dragon Math Battle** | `dragon-math-battle.html` | [Direct link](https://gcipres.github.io/privacy-policies/dragon-math-battle.html) | [Direct link](https://gcipres.github.io/privacy-policies/dragon-math-battle.html) |
 | **Eisenhower Matrix** | `eisenhower-matrix.html` | [Direct link](https://gcipres.github.io/privacy-policies/eisenhower-matrix.html) | [Direct link](https://gcipres.github.io/privacy-policies/eisenhower-matrix.html) |
@@ -34,9 +36,10 @@ Each application has its own independent HTML file in the root of the repository
 privacy-policies/
 ├── README.md                   # Documentation and legal links index
 ├── index.html                  # Public portal listing all applications
+├── activity-log.html           # Privacy policy and terms for Activity Log app
 ├── boxing-timer.html           # Privacy policy and terms for Boxing Timer app
 ├── dark-chronometer.html       # Privacy policy and terms for Dark Chronometer app
-├── dragon-math-battle.html     # Privacy policy and terms for Dragon Math Battle app
+├── dragon-math-battle.html     # Privacy policy and terms for Dragon Math Battle game
 ├── eisenhower-matrix.html      # Privacy policy and terms for Eisenhower Matrix app
 ├── focus-day.html              # Privacy policy and terms for Focus Day app
 ├── make-it-a-habit.html        # Privacy policy and terms for Make It A Habit app
