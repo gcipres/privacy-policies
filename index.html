@@ -4,65 +4,206 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>iPappslab — Privacy Policies & Terms of Service</title>
+  <style>
+    :root {
+      --bg-color: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: var(--card-bg);
+      border-bottom: 1px solid var(--border);
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    main {
+      flex: 1;
+      max-width: 1040px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.25rem;
+      align-content: start;
+    }
+
+    .app-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .app-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025);
+      border-color: #cbd5e1;
+    }
+
+    .app-card h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: var(--text-main);
+    }
+
+    .app-card a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 500;
+      font-size: 0.9rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border);
+      transition: color 0.15s ease;
+    }
+
+    .app-card a:hover {
+      color: var(--accent-hover);
+    }
+
+    .app-card a::after {
+      content: "→";
+      font-size: 1.1rem;
+      transition: transform 0.15s ease;
+    }
+
+    .app-card a:hover::after {
+      transform: translateX(3px);
+    }
+
+    footer {
+      background-color: var(--card-bg);
+      border-top: 1px solid var(--border);
+      padding: 1.5rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.875rem;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
 </head>
 <body>
   <header>
     <h1>iPappslab</h1>
     <p>Official Portal for Privacy Policies and Terms of Service</p>
   </header>
-    <main>
-    <div>
+
+  <main>
+    <article class="app-card">
       <h2>Boxing Timer</h2>
-      <a href="boxing-timer.html">Privacy Policy and Terms of Service</a>
-    </div>
-    <div>
+      <a href="boxing-timer.html">Privacy Policy &amp; Terms</a>
+    </article>
+
+    <article class="app-card">
       <h2>Dark Chronometer</h2>
-      <a href="dark-chronometer.html">Privacy Policy and Terms of Service</a>
-    </div>
-    <div>
+      <a href="dark-chronometer.html">Privacy Policy &amp; Terms</a>
+    </article>
+
+    <article class="app-card">
       <h2>Dragon Math Battle</h2>
-      <a href="dragon-math-battle.html">Privacy Policy and Terms of Service</a>
-    </div>
-    <div>
+      <a href="dragon-math-battle.html">Privacy Policy &amp; Terms</a>
+    </article>
+
+    <article class="app-card">
       <h2>Eisenhower Matrix</h2>
-      <a href="eisenhower-matrix.html">Privacy Policy and Terms of Service</a>
-    </div>
-    <div>
+      <a href="eisenhower-matrix.html">Privacy Policy &amp; Terms</a>
+    </article>
+
+    <article class="app-card">
       <h2>Focus Day</h2>
-      <a href="focus-day.html">Privacy Policy and Terms of Service</a>
-    </div>
-    <div>
+      <a href="focus-day.html">Privacy Policy &amp; Terms</a>
+    </article>
+
+    <article class="app-card">
       <h2>Make It A Habit</h2>
-      <a href="make-it-a-habit.html">Privacy Policy and Terms of Service</a>
-    </div>
-    <div>
+      <a href="make-it-a-habit.html">Privacy Policy &amp; Terms</a>
+    </article>
+
+    <article class="app-card">
       <h2>Quiz Primaria</h2>
-      <a href="quiz-primaria.html">Privacy Policy and Terms of Service</a>
-    </div>
-    <div>
+      <a href="quiz-primaria.html">Privacy Policy &amp; Terms</a>
+    </article>
+
+    <article class="app-card">
       <h2>Quotes</h2>
-      <a href="quotes.html">Privacy Policy and Terms of Service</a>
-    </div>
-    <div>
+      <a href="quotes.html">Privacy Policy &amp; Terms</a>
+    </article>
+
+    <article class="app-card">
       <h2>Roll The Dice</h2>
-      <a href="roll-the-dice.html">Privacy Policy and Terms of Service</a>
-    </div>
-    <div>
+      <a href="roll-the-dice.html">Privacy Policy &amp; Terms</a>
+    </article>
+
+    <article class="app-card">
       <h2>Safe Money</h2>
-      <a href="safe-money.html">Privacy Policy and Terms of Service</a>
-    </div>
-    <div>
+      <a href="safe-money.html">Privacy Policy &amp; Terms</a>
+    </article>
+
+    <article class="app-card">
       <h2>Savings</h2>
-      <a href="savings.html">Privacy Policy and Terms of Service</a>
-    </div>
-    <div>
+      <a href="savings.html">Privacy Policy &amp; Terms</a>
+    </article>
+
+    <article class="app-card">
       <h2>Up</h2>
-      <a href="up.html">Privacy Policy and Terms of Service</a>
-    </div>
+      <a href="up.html">Privacy Policy &amp; Terms</a>
+    </article>
   </main>
 
   <footer>
-    <p>&copy; 2026 iPappslab. Contact: ipappslab@gmail.com</p>
+    <p>&copy; 2026 iPappslab. Contact: <a href="mailto:ipappslab@gmail.com">ipappslab@gmail.com</a></p>
   </footer>
 </body>
 </html>
