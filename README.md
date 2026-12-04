@@ -12,8 +12,8 @@ Below are the direct routes per application for configuration in **Google Play C
 
 | Application | File | Privacy Policy | Terms of Service |
 | :--- | :--- | :--- | :--- |
-| **Quotes** | `quotes.html` | [Direct link](https://github.io) | [Direct link](https://github.io) |
-| **Up** | `up.html` | [Direct link](https://github.io) | [Direct link](https://github.io) |
+| **Quotes** | `quotes.html` | [Direct link](https://gcipres.github.io/privacy-policies/quotes.html) | [Direct link](https://gcipres.github.io/privacy-policies/quotes.html) |
+| **Up** | `up.html` | [Direct link](https://gcipres.github.io/privacy-policies/up.html) | [Direct link](https://gcipres.github.io/privacy-policies/up.html) |
 
 ---
 
