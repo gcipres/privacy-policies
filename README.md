@@ -24,6 +24,7 @@ Below are the direct routes per application for configuration in **Google Play C
 | **Roll The Dice** | `roll-the-dice.html` | [Direct link](https://gcipres.github.io/privacy-policies/roll-the-dice.html) | [Direct link](https://gcipres.github.io/privacy-policies/roll-the-dice.html) |
 | **Safe Money** | `safe-money.html` | [Direct link](https://gcipres.github.io/privacy-policies/safe-money.html) | [Direct link](https://gcipres.github.io/privacy-policies/safe-money.html) |
 | **Savings** | `savings.html` | [Direct link](https://gcipres.github.io/privacy-policies/savings.html) | [Direct link](https://gcipres.github.io/privacy-policies/savings.html) |
+| **SoloNote** | `solonote.html` | [Direct link](https://gcipres.github.io/privacy-policies/solonote.html) | [Direct link](https://gcipres.github.io/privacy-policies/solonote.html) |
 | **Up** | `up.html` | [Direct link](https://gcipres.github.io/privacy-policies/up.html) | [Direct link](https://gcipres.github.io/privacy-policies/up.html) |
 
 ---
@@ -48,6 +49,7 @@ privacy-policies/
 ├── roll-the-dice.html          # Privacy policy and terms for Roll The Dice app
 ├── safe-money.html             # Privacy policy and terms for Safe Money app
 ├── savings.html                # Privacy policy and terms for Savings app
+├── solonote.html               # Privacy policy and terms for SoloNote app
 └── up.html                     # Privacy policy and terms for Up game
 
 ```
