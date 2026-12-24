@@ -25,6 +25,7 @@ Below are the direct routes per application for configuration in **Google Play C
 | **Safe Money** | `safe-money.html` | [Direct link](https://gcipres.github.io/privacy-policies/safe-money.html) | [Direct link](https://gcipres.github.io/privacy-policies/safe-money.html) |
 | **Savings** | `savings.html` | [Direct link](https://gcipres.github.io/privacy-policies/savings.html) | [Direct link](https://gcipres.github.io/privacy-policies/savings.html) |
 | **SoloNote** | `solonote.html` | [Direct link](https://gcipres.github.io/privacy-policies/solonote.html) | [Direct link](https://gcipres.github.io/privacy-policies/solonote.html) |
+| **Sumly** | `sumly.html` | [Direct link](https://gcipres.github.io/privacy-policies/sumly.html) | [Direct link](https://gcipres.github.io/privacy-policies/sumly.html) |
 | **Up** | `up.html` | [Direct link](https://gcipres.github.io/privacy-policies/up.html) | [Direct link](https://gcipres.github.io/privacy-policies/up.html) |
 
 ---
@@ -50,6 +51,7 @@ privacy-policies/
 ├── safe-money.html             # Privacy policy and terms for Safe Money app
 ├── savings.html                # Privacy policy and terms for Savings app
 ├── solonote.html               # Privacy policy and terms for SoloNote app
+├── sumly.html                  # Privacy policy and terms for Sumly game
 └── up.html                     # Privacy policy and terms for Up game
 
 ```
