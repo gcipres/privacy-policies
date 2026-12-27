@@ -44,6 +44,7 @@ privacy-policies/
 ├── dragon-math-battle.html     # Privacy policy and terms for Dragon Math Battle game
 ├── eisenhower-matrix.html      # Privacy policy and terms for Eisenhower Matrix app
 ├── focus-day.html              # Privacy policy and terms for Focus Day app
+├── gridzo.html                 # Privacy policy and terms for Gridzo game
 ├── make-it-a-habit.html        # Privacy policy and terms for Make It A Habit app
 ├── quiz-primaria.html          # Privacy policy and terms for Quiz Primaria app
 ├── quotes.html                 # Privacy policy and terms for Quotes app
