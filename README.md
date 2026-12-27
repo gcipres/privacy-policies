@@ -18,6 +18,7 @@ Below are the direct routes per application for configuration in **Google Play C
 | **Dragon Math Battle** | `dragon-math-battle.html` | [Direct link](https://gcipres.github.io/privacy-policies/dragon-math-battle.html) | [Direct link](https://gcipres.github.io/privacy-policies/dragon-math-battle.html) |
 | **Eisenhower Matrix** | `eisenhower-matrix.html` | [Direct link](https://gcipres.github.io/privacy-policies/eisenhower-matrix.html) | [Direct link](https://gcipres.github.io/privacy-policies/eisenhower-matrix.html) |
 | **Focus Day** | `focus-day.html` | [Direct link](https://gcipres.github.io/privacy-policies/focus-day.html) | [Direct link](https://gcipres.github.io/privacy-policies/focus-day.html) |
+| **Gridzo** | `gridzo.html` | [Direct link](https://gcipres.github.io/privacy-policies/gridzo.html) | [Direct link](https://gcipres.github.io/privacy-policies/gridzo.html) |
 | **Make It A Habit** | `make-it-a-habit.html` | [Direct link](https://gcipres.github.io/privacy-policies/make-it-a-habit.html) | [Direct link](https://gcipres.github.io/privacy-policies/make-it-a-habit.html) |
 | **Quiz Primaria** | `quiz-primaria.html` | [Direct link](https://gcipres.github.io/privacy-policies/quiz-primaria.html) | [Direct link](https://gcipres.github.io/privacy-policies/quiz-primaria.html) |
 | **Quotes** | `quotes.html` | [Direct link](https://gcipres.github.io/privacy-policies/quotes.html) | [Direct link](https://gcipres.github.io/privacy-policies/quotes.html) |
