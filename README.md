@@ -25,6 +25,7 @@ Below are the direct routes per application for configuration in **Google Play C
 | **Roll The Dice** | `roll-the-dice.html` | [Direct link](https://gcipres.github.io/privacy-policies/roll-the-dice.html) | [Direct link](https://gcipres.github.io/privacy-policies/roll-the-dice.html) |
 | **Safe Money** | `safe-money.html` | [Direct link](https://gcipres.github.io/privacy-policies/safe-money.html) | [Direct link](https://gcipres.github.io/privacy-policies/safe-money.html) |
 | **Savings** | `savings.html` | [Direct link](https://gcipres.github.io/privacy-policies/savings.html) | [Direct link](https://gcipres.github.io/privacy-policies/savings.html) |
+| **Seek Grid** | `seek-grid.html` | [Direct link](https://gcipres.github.io/privacy-policies/seek-grid.html) | [Direct link](https://gcipres.github.io/privacy-policies/seek-grid.html) |
 | **SoloNote** | `solonote.html` | [Direct link](https://gcipres.github.io/privacy-policies/solonote.html) | [Direct link](https://gcipres.github.io/privacy-policies/solonote.html) |
 | **Sumly** | `sumly.html` | [Direct link](https://gcipres.github.io/privacy-policies/sumly.html) | [Direct link](https://gcipres.github.io/privacy-policies/sumly.html) |
 | **Up** | `up.html` | [Direct link](https://gcipres.github.io/privacy-policies/up.html) | [Direct link](https://gcipres.github.io/privacy-policies/up.html) |
